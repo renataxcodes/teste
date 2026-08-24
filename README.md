@@ -1,2 +1,2 @@
 # teste
-repositorio para teste
+Repositório para testes
